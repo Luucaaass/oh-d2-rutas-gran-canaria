@@ -84,6 +84,14 @@ no usar esos resultados en la memoria.)*
 - Todas las consultas verifican igualdad de coste óptimo frente a Dijkstra y una submuestra de
   consultas reales se contrasta directamente contra `networkx.dijkstra_path_length`.
 
+## Mapas interactivos online (GitHub Pages)
+
+| Ruta en Gran Canaria | Coche (`drive`) | Tráfico horario FIFO (`drive`) | Bicicleta (`bike`) | A pie (`walk`) |
+|---|---|---|---|---|
+| **ULPGC Tafira → Maspalomas** | [Ver mapa](https://luucaaass.github.io/oh-d2-rutas-gran-canaria/results/mapas/drive_ulpgc_maspalomas.html) | [Ver mapa](https://luucaaass.github.io/oh-d2-rutas-gran-canaria/results/mapas/drive_trafico_ulpgc_maspalomas.html) | [Ver mapa](https://luucaaass.github.io/oh-d2-rutas-gran-canaria/results/mapas/bike_ulpgc_maspalomas.html) | [Ver mapa](https://luucaaass.github.io/oh-d2-rutas-gran-canaria/results/mapas/walk_ulpgc_maspalomas.html) |
+| **Santa Catalina → Teror** | [Ver mapa](https://luucaaass.github.io/oh-d2-rutas-gran-canaria/results/mapas/drive_las_teror.html) | [Ver mapa](https://luucaaass.github.io/oh-d2-rutas-gran-canaria/results/mapas/drive_trafico_las_teror.html) | [Ver mapa](https://luucaaass.github.io/oh-d2-rutas-gran-canaria/results/mapas/bike_las_teror.html) | [Ver mapa](https://luucaaass.github.io/oh-d2-rutas-gran-canaria/results/mapas/walk_las_teror.html) |
+| **Santa Catalina → Agaete** | [Ver mapa](https://luucaaass.github.io/oh-d2-rutas-gran-canaria/results/mapas/drive_las_agaete.html) | [Ver mapa](https://luucaaass.github.io/oh-d2-rutas-gran-canaria/results/mapas/drive_trafico_las_agaete.html) | [Ver mapa](https://luucaaass.github.io/oh-d2-rutas-gran-canaria/results/mapas/bike_las_agaete.html) | [Ver mapa](https://luucaaass.github.io/oh-d2-rutas-gran-canaria/results/mapas/walk_las_agaete.html) |
+
 ## Datos y licencias
 
 - **Red viaria:** © colaboradores de OpenStreetMap, licencia ODbL 1.0
