@@ -1,0 +1,25 @@
+# Entornos virtuales y compilados Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Configuración de IDE
+.idea/
+.vscode/
+
+# Datos pesados y cachés descargadas (reproducibles mediante scripts/)
+cache/
+data/*.graphml
+data/*.tif
+data/elev_*.json
+
+# Carpetas antiguas o ejecuciones parciales de prueba
+results_bike/
+results_walk_bike/
+results_synthetic/

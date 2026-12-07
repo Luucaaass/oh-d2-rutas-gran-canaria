@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "d2rutas"
+version = "1.0.0"
+description = "Búsqueda de rutas óptimas sobre la red viaria real de Gran Canaria (Optimización y Heurística, ULPGC)."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    { name = "GCID - ULPGC (Optimización y Heurística)" }
+]
+dependencies = [
+    "osmnx>=2.0,<3.0",
+    "networkx>=3.2,<4.0",
+    "folium>=0.17,<1.0",
+    "numpy>=1.26,<3.0",
+    "pandas>=2.2,<4.0",
+    "scipy>=1.13,<2.0",
+    "matplotlib>=3.9,<4.0",
+    "tabulate>=0.9,<1.0",
+    "requests>=2.31,<3.0",
+    "rasterio>=1.4,<2.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0,<10.0",
+]
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v"

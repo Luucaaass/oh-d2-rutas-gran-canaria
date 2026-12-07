@@ -1,0 +1,7 @@
+red,par,caso,soluciones_escalarizacion,soluciones_martins,no_soportadas,etiquetas_expandidas,tiempo_martins_s,truncado,motivo_truncado
+bike,distancia_vs_desnivel,ULPGC Tafira -> Maspalomas (faro),9,222,217,200000,0.64,True,max_labels
+bike,distancia_vs_desnivel,Las Palmas (Santa Catalina) -> Teror,10,205,196,49552,0.201,False,—
+bike,distancia_vs_desnivel,Las Palmas (Santa Catalina) -> Agaete,5,11,6,582,0.106,False,—
+bike,tiempo_vs_preferencia_bici,ULPGC Tafira -> Maspalomas (faro),11,267,263,200000,0.633,True,max_labels
+bike,tiempo_vs_preferencia_bici,Las Palmas (Santa Catalina) -> Teror,7,75,68,17955,0.147,False,—
+bike,tiempo_vs_preferencia_bici,Las Palmas (Santa Catalina) -> Agaete,10,471,468,200000,0.605,True,max_labels

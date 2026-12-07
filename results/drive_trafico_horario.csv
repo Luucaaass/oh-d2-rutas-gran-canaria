@@ -1,0 +1,4 @@
+caso,longitud_valle_km,tiempo_valle_min,longitud_punta_km,tiempo_punta_min,incremento_pct,similitud_jaccard,cambia_ruta
+ULPGC Tafira -> Maspalomas (faro),56.57,37.33,56.61,71.2,90.7,0.611,True
+Las Palmas (Santa Catalina) -> Teror,21.43,26.16,21.44,44.71,70.9,0.116,True
+Las Palmas (Santa Catalina) -> Agaete,32.77,27.82,32.6,53.11,90.9,0.61,True

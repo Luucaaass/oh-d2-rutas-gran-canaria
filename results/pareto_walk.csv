@@ -1,0 +1,4 @@
+red,par,caso,soluciones_escalarizacion,soluciones_martins,no_soportadas,etiquetas_expandidas,tiempo_martins_s,truncado,motivo_truncado
+walk,distancia_vs_desnivel,ULPGC Tafira -> Maspalomas (faro),11,350,345,200000,0.725,True,max_labels
+walk,distancia_vs_desnivel,Las Palmas (Santa Catalina) -> Teror,11,391,380,187339,0.629,False,—
+walk,distancia_vs_desnivel,Las Palmas (Santa Catalina) -> Agaete,10,115,105,11982,0.152,False,—
