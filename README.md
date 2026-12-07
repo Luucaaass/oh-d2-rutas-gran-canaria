@@ -18,29 +18,31 @@ sobre la red viaria real de Gran Canaria (OpenStreetMap vía OSMnx) con algoritm
 | Benchmark riguroso (orden aleatorizado, NetworkX en red real, Wilcoxon, memoria) | `src/d2rutas/benchmark.py` |
 | Visualización interactiva ligera (Folium canvas/GeoJson) y gráficas científicas | `src/d2rutas/viz.py` → `results/mapas/`, `results/figuras/` |
 | Batería de tests unitarios y de integración | `tests/test_algorithms.py` |
-| Memoria académica y apartado de IA | `memoria/memoria_plantilla.md` → `memoria/memoria.md` |
+| Memoria académica, exportación PDF y apartado de IA | `memoria/memoria_plantilla.md` → `memoria/memoria.md` → `memoria/memoria.pdf` (`scripts/build_memoria.py`, `scripts/render_memoria_pdf.py`) |
 
 ## Instalación
+
+Flujo principal recomendado mediante `pyproject.toml` (instala el paquete `d2rutas` en modo editable junto con todas las dependencias, incluido `rasterio`, y `pytest` para ejecutar la batería de pruebas):
 
 ### Windows (PowerShell)
 
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
-pip install -r requirements.txt
-pip install -e .
+pip install -e ".[dev]"
 pytest -v
 ```
 
-### Linux / macOS (bash)
+### Linux / macOS (bash / zsh)
 
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
-pip install -r requirements.txt
-pip install -e .
+pip install -e ".[dev]"
 pytest -v
 ```
+
+*(Usa `pip install -e .` si solo necesitas las dependencias de ejecución sin `pytest`. Como referencia reproducible, `requirements.txt` fija las versiones exactas verificadas en Python 3.11.9 con exactamente las mismas dependencias que `pyproject.toml`.)*
 
 ## Ejecución con datos reales (Gran Canaria)
 
@@ -63,11 +65,19 @@ python scripts/run_all.py --networks drive,walk,bike --elevation dem --queries 2
 - Si Nominatim no devuelve bien el polígono de la isla, añade `--bbox`.
 - Todas las tablas, gráficas y mapas consolidados se escriben de forma incremental en `results/`.
 
-3. Consolidar las tablas reales en la memoria:
+3. Consolidar las tablas reales, figuras y enlaces en `memoria/memoria.md`:
 
 ```powershell
 python scripts/build_memoria.py
 ```
+
+4. Exportar `memoria/memoria.md` a `memoria/memoria.pdf` (requiere Google Chrome, Chromium o Microsoft Edge instalado y conexión para cargar Marked/KaTeX; el HTML intermedio se crea en un directorio temporal y se elimina automáticamente):
+
+```powershell
+python scripts/render_memoria_pdf.py
+```
+
+*(Puedes pasar `--browser /ruta/al/navegador` si el ejecutable no está en una ruta estándar.)*
 
 ## Prueba de humo sin internet
 

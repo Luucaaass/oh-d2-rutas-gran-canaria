@@ -9,7 +9,8 @@ description = "Búsqueda de rutas óptimas sobre la red viaria real de Gran Cana
 readme = "README.md"
 requires-python = ">=3.10"
 authors = [
-    { name = "GCID - ULPGC (Optimización y Heurística)" }
+    { name = "Lucas Rodríguez Hernández" },
+    { name = "Jaime Ercilla Martín" },
 ]
 dependencies = [
     "osmnx>=2.0,<3.0",

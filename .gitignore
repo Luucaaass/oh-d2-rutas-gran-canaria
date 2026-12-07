@@ -23,3 +23,6 @@ data/elev_*.json
 results_bike/
 results_walk_bike/
 results_synthetic/
+
+# Posibles ficheros HTML intermedios en memoria/
+memoria/*.html

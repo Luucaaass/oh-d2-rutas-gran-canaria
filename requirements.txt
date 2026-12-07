@@ -1,4 +1,4 @@
-# Verificado en Python 3.11.9 (compatible con Python >=3.10)
+# Dependencias principales (misma lista que pyproject.toml; verificado en Python 3.11.9)
 osmnx~=2.1.2
 networkx~=3.6.1
 folium~=0.20.0
@@ -9,4 +9,6 @@ matplotlib~=3.11.2
 tabulate~=0.10.0
 requests~=2.34.2
 rasterio~=1.4.4
+
+# Desarrollo y tests (equivalente a [project.optional-dependencies].dev en pyproject.toml)
 pytest~=9.2.0
